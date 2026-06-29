@@ -3,7 +3,7 @@
 Ce script est une première version utilisable mais avec beaucoup de contrainte de dans la forme et le contenu des données d'entré, elle nécessitera de nombreuses améliorations.
 But
 ----
-Ce dépôt contient un script main.py qui traite des fichiers CSV exportés (format .TX1) contenant des mesures.
+Ce dépôt contient un script permettant de calculer les indices de rétentions de Kovats à partir de fichier de données d'analyses et de générer en sortie des rapport au format pdf et/ou csv 
 
 Format attendu des fichiers
 --------------------------
